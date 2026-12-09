@@ -1,0 +1,40 @@
+{
+  "trajectory_type": "Lissajous S-curve figure-8",
+  "num_frames": 500,
+  "seed": 999,
+  "detection_metrics": {
+    "accuracy": 0.7,
+    "precision": 1.0,
+    "recall": 0.6629213483146067,
+    "f1": 0.7972972972972973,
+    "confusion_matrix": {
+      "tp": 295,
+      "fp": 0,
+      "tn": 55,
+      "fn": 150
+    }
+  },
+  "localization_comparison": [
+    {
+      "Method": "Single Radar 0",
+      "Coordinate MAE": 19.29452896118164,
+      "Coordinate RMSE": 31.772201538085938,
+      "Mean Euclidean Error": 29.354393005371094
+    },
+    {
+      "Method": "Confidence Fusion",
+      "Coordinate MAE": 2.8642117977142334,
+      "Coordinate RMSE": 3.8915867805480957,
+      "Mean Euclidean Error": 4.651767730712891
+    },
+    {
+      "Method": "Residual GCN",
+      "Coordinate MAE": 2.8252851963043213,
+      "Coordinate RMSE": 3.8521530628204346,
+      "Mean Euclidean Error": 4.618544578552246
+    }
+  ],
+  "relative_error_reduction_vs_single_radar": 84.26625759998794,
+  "relative_error_reduction_vs_fusion": 0.7142048804649415,
+  "note": "Evaluation on novel unseen dynamic trajectory; model weights and original test metrics were unchanged."
+}

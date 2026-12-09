@@ -1,0 +1,30 @@
+{
+  "detection_accuracy": 0.8577333333333333,
+  "detection_precision": 0.8792537313432836,
+  "detection_recall": 0.958041958041958,
+  "detection_f1": 0.9169585181726204,
+  "localization_coordinate_mae": 6.006054878234863,
+  "localization_coordinate_rmse": 6.883822242547536,
+  "localization_mean_euclidean_error": 9.355371475219727,
+  "baseline_comparison": [
+    {
+      "Method": "Single radar (Radar 0)",
+      "Coordinate MAE": 0.8206312656402588,
+      "Coordinate RMSE": 1.810273743472559,
+      "Mean Euclidean Error": 1.2418527603149414
+    },
+    {
+      "Method": "Confidence-weighted fusion",
+      "Coordinate MAE": 0.44857633113861084,
+      "Coordinate RMSE": 0.5784512707489482,
+      "Mean Euclidean Error": 0.7044047713279724
+    },
+    {
+      "Method": "Proposed GCN",
+      "Coordinate MAE": 6.006054878234863,
+      "Coordinate RMSE": 6.883821965470557,
+      "Mean Euclidean Error": 9.355371475219727
+    }
+  ],
+  "note": "Metrics on held-out synthetic test data; not physical radar measurements."
+}

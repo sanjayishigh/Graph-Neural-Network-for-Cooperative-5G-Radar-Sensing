@@ -1,0 +1,21 @@
+{
+  "seed": 42,
+  "frames": 10000,
+  "sensors": 5,
+  "node_feature_names": [
+    "sensor_x",
+    "sensor_y",
+    "estimated_x",
+    "estimated_y",
+    "radial_velocity",
+    "snr",
+    "detection_confidence"
+  ],
+  "communication_radius": 65.0,
+  "split": {
+    "train": "70%",
+    "validation": "15%",
+    "test": "15%"
+  },
+  "note": "Synthetic simulation data; not physical radar measurements."
+}
